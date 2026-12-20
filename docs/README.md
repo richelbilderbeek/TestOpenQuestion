@@ -8,5 +8,4 @@ TestOpenQuestion is one of [Richèl Bilderbeek's testing tools](https://richelbi
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestOpenQuestion)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
